@@ -1,17 +1,13 @@
-:::::::::::::::::::::::::: INVENTORY MANAGEMENT SYSTEM IN PHP :::::::::::::::::::::::::: 
+This Project Is Minor-Project of Parul University.
 
-:::::::::::::::::::::::::: MORE: https://www.alphacodecamp.com.ng ::::::::::::::::::::::::::
-:::::::::::::::::::::::::: MORE: https://www.alphacodecamp.com.ng ::::::::::::::::::::::::::
-:::::::::::::::::::::::::: MORE: https://www.alphacodecamp.com.ng ::::::::::::::::::::::::::
+Developed By 
+---------------- Shivam Sheth ----------------
+---------------- Sahil Patel ----------------
+---------------- Nishchay Gandhi ----------------
 
+Tech Stack 
 
+Front-End : HTML, CSS, JavaScript, Bootstrap5
+Back-End : PHP, Jquery, Ajax
+Data-Base : MySQL
 
-Username : mayuri.infospace@gmail.com
-Password : admin
-
-
-
-
-:::::::::::::::::::::::::: MORE: https://www.alphacodecamp.com.ng ::::::::::::::::::::::::::
-:::::::::::::::::::::::::: MORE: https://www.alphacodecamp.com.ng ::::::::::::::::::::::::::
-:::::::::::::::::::::::::: MORE: https://www.alphacodecamp.com.ng ::::::::::::::::::::::::::
